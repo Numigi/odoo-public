@@ -1,6 +1,6 @@
 - url: https://github.com/odoo/odoo
   branch: "18.0"
-  commit: 4e4300d80c7a5654f0bc8f9aea9d5f3b1049393f
+  commit: 5794ead773f9392557bcbefb2fa00c2e41e76e45
   base: true
   patches:
     - file: patches/enable-specific-conf.patch
